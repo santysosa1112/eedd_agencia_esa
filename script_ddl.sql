@@ -1,0 +1,3 @@
+DROP DATABASE IF EXISTS agencia_esa_XXX;
+CREATE DATABASE IF NOT EXISTS agencia_esa_XXX;
+USE agencia_esa_SSB;
